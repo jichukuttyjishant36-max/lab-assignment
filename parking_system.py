@@ -113,7 +113,7 @@ def main():
     elif choice == 6:
       total_income()
     elif choice == 7:
-      print("Thank you for using our system")
+      
       break
     else:
       print("invalid choice")
